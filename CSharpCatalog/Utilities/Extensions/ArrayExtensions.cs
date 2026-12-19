@@ -28,4 +28,17 @@ public static class ArrayExtensions
             return true;
         }
     }
+
+    extension(byte[] array)
+    {
+        public string ToHexStringUpper()
+        {
+            return Convert.ToHexString(array);
+        }
+
+        public string ToHexStringLower()
+        {
+            return Convert.ToHexStringLower(array);
+        }
+    }
 }
